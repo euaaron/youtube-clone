@@ -47,3 +47,5 @@ The project also includes a video download feature that allows users to download
 ### Team
 
 Me, [`Aaron Carneiro`](https://github.com/euaaron) and a bit of GPT-5, who did a few fixes in the web scrapper and Grok Code 1 who made the download button work by creating a /api/youtube/download route that uses youtube-dl-exec to download the video.
+
+> Disclaimer: this code is "uma zona" cuz I decided to use express thinking that the backend would be simple and small, but in the end it became a mess... for the next version I'll use Next.js and React like most of my projects.
