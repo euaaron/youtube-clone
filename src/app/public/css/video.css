@@ -1,0 +1,148 @@
+#video-title {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  margin: 0 0 0.5rem 0;
+}
+
+#video-title.skeleton {
+  height: 1.6rem;
+}
+
+#channel-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#channel-info > img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#channel-info > img:not([src]),
+#channel-info > img[src=''] {
+  visibility: hidden;
+}
+
+#channel-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-right: 0.5rem;
+}
+
+#channel-details > h2 {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  font-weight: 500;
+  margin: 0;
+}
+
+#channel-details > h2.skeleton {
+  height: 1.2rem;
+}
+
+#channel-details > p {
+  margin: 0;
+}
+
+#video-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#subscribe-button {
+  background: #f1f1f1;
+  color: #010203;
+}
+
+#subscribe-button:hover {
+  background: var(--alt-background-hover);
+}
+
+#video-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+#rate {
+  display: flex;
+  align-items: center;
+  background: var(--alt-background);
+  border-radius: 1rem;
+}
+
+#rate > button {
+  background-color: transparent;
+  border-radius: 1rem 0 0 1rem;
+}
+
+#rate > button:hover {
+  background: var(--alt-background-hover);
+}
+
+#rate > button ~ button {
+  border-radius: 0 1rem 1rem 0;
+  position: relative;
+}
+
+#rate > button ~ button::before {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 60%;
+  background: white;
+  border-radius: 1rem;
+  opacity: 0.2;
+  z-index: 1;
+  position: absolute;
+  left: 0;
+  top: auto;
+  bottom: auto;
+}
+
+#video-description {
+  padding: 1rem;
+  background: var(--alt-background);
+  border-radius: 1rem;
+  color: var(--foreground);
+}
+
+#video-description > p {
+  margin: 0;
+  line-height: 1.5;
+  max-height: 10rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#views-published {
+  font-weight: bold;
+}
+
+#views-published.skeleton {
+  display: inline-block;
+  height: 0.9rem;
+  width: 12rem;
+}
+
+.player.skeleton {
+  min-height: 180px;
+}
+
+#video-controls button.skeleton {
+  border-radius: 1rem;
+}
+
+#rate > button.skeleton {
+  border-radius: 1rem 0 0 1rem;
+}
+
+#rate > button.skeleton ~ button.skeleton {
+  border-radius: 0 1rem 1rem 0;
+}

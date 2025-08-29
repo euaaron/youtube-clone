@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>not YouTube</title>
+    <!-- Preload External resources -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+    /></noscript>
+    <!-- Load custom styles -->
+    <link rel="stylesheet" href="./public/css/styles.css" />
+  </head>
+  <body>
+    <div id="topbar">
+      <div class="inner">
+        <a id="logo" href="/" aria-label="Home">
+          <img src="./public/assets/youtube.svg" alt="YouTube" />
+        </a>
+        <form id="search-form" role="search" aria-label="Search videos">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Paste an URL from YouTube or a video ID"
+            autocomplete="true"
+          />
+          <button type="submit" aria-label="Search">
+            <i class="fa-thin fa-magnifying-glass"></i>
+          </button>
+        </form>
+        <div id="user-avatar">
+          <img src="https://github.com/euaaron.png" alt="Aaron Carneiro" />
+        </div>
+      </div>
+    </div>
+    <div id="app">
+      <section>
+        <main>
+          <div class="player"></div>
+          <section>
+            <h1 id="video-title"></h1>
+            <div id="video-meta">
+              <div id="channel-info">
+                <img alt="Channel Logo" width="64px" height="64px" />
+                <div id="channel-details">
+                  <h2 id="channel-name"></h2>
+                  <p id="subscriber-count"></p>
+                </div>
+                <button id="subscribe-button" hidden>Subscribe</button>
+              </div>
+              <div id="video-controls">
+                <div id="rate">
+                  <button id="like-button">
+                    <i class="fa-thin fa-thumbs-up"></i>
+                    <span id="like-count"></span>
+                  </button>
+                  <button id="dislike-button">
+                    <i class="fa-thin fa-thumbs-down"></i>
+                  </button>
+                </div>
+                <button id="share-button">
+                  <i class="fa-thin fa-share"></i>
+                  <span>Share</span>
+                </button>
+                <button id="download-button">
+                  <i class="fa-thin fa-download"></i>
+                  <span>Download</span>
+                </button>
+              </div>
+            </div>
+          </section>
+          <section id="video-description">
+            <small id="views-published"></small>
+            <p id="description"></p>
+          </section>
+        </main>
+      </section>
+      <aside>
+        <div id="related-videos">
+          <h2>Related Videos</h2>
+          <ul id="related-videos-list"></ul>
+        </div>
+      </aside>
+    </div>
+    <script type="module" src="./public/js/main.js"></script>
+  </body>
+</html>

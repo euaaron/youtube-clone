@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Scrapping API</title>
+    <link
+      rel="preload"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <!-- preload inter font -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="content">
+      <header>
+        <h1>
+          <img src="./assets/youtube.svg" alt="YouTube Logo" />
+          Scrapping API
+        </h1>
+      </header>
+      <main>
+        <section id="try-out">
+          <h2>Try it out</h2>
+          <form id="youtube-form">
+            <label for="youtube-url">
+              <input id="youtube-url" type="text" placeholder="Enter an URL from YouTube" />
+              <button type="submit">Get data</button>
+            </label>
+          </form>
+          <code>Search results will appear here.</code>
+        </section>
+        <section id="how-to">
+          <h2>Endpoints</h2>
+          <h3>GET /api/youtube?url={video_url}</h3>
+          <p>Get details of a specific YouTube video or channel, according to the url passed.</p>
+          <h3>GET /api/youtube/download?url={video_url}</h3>
+          <p>
+            Download the video file from YouTube. Returns the video as a downloadable MP4 file with
+            proper headers.
+          </p>
+          <p>
+            <strong>Note:</strong> Downloads videos in 720p or lower quality to manage file sizes.
+            Requires youtube-dl to be installed on the system.
+          </p>
+          <h4>Example of allowed url formats:</h4>
+          <ul id="allowed-urls">
+            <li>
+              <code>https://www.youtube.com/watch?v=DHEOF_rcND8 <span>// video url</span></code>
+            </li>
+            <li>
+              <code>youtu.be/DHEOF_rcND8 <span>// shortened video url</span></code>
+            </li>
+            <li>
+              <code>DHEOF_rcND8 <span>// just the video id</span></code>
+            </li>
+            <li>
+              <code
+                >https://www.youtube.com/channel/UCBhinEaI6wf2XjOiVheY20w
+                <span>// channel url</span></code
+              >
+            </li>
+            <li>
+              <code>https://youtube.com/@relbeits <span>// channel shortened url</span></code>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <p>
+        Made by <a href="https://github.com/euaaron">Aaron Carneiro</a> with Node.js, Express,
+        TypeScript, and Cheerio.
+      </p>
+      <small>
+        This API is not affiliated with YouTube, it is an academic project and it was not intended
+        for commercial use. <br /><strong>Use it at your own risk!</strong>
+      </small>
+    </footer>
+    <script src="./scripts.js" type="module"></script>
+  </body>
+</html>

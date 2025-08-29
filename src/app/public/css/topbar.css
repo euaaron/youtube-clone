@@ -1,0 +1,72 @@
+#topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 56px;
+  background: #0f0f0faa;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+#topbar .inner {
+  height: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 0.75rem 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+#topbar #logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+#topbar #logo img {
+  height: 24px;
+  width: auto;
+  display: block;
+}
+
+#search-form {
+  flex: 0 1 720px;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+#search-form input {
+  flex: 1;
+  min-width: 0;
+  background: #121212;
+  color: var(--foreground);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 2rem 0 0 2rem;
+  padding: 0.5rem 0.75rem;
+}
+
+#search-form input:focus {
+  outline: none;
+  border-color: rgba(54, 134, 255, 0.6);
+}
+
+#search-form button[type='submit'] {
+  padding: 0.6rem 1.25rem;
+  border-radius: 0 2rem 2rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: none;
+}
+
+#user-avatar {
+  display: inline-flex;
+  align-items: center;
+}
+
+#user-avatar img {
+  height: 2.25rem;
+  width: 2.25rem;
+  border-radius: 50%;
+  display: block;
+}
